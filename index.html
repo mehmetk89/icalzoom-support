@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>iCalZoom Support</title>
+  <style>
+    :root { --fg:#111; --muted:#666; --bg:#f7f7f8; --card:#fff; --line:#e7e7ea; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; color:var(--fg); background:var(--bg); }
+    .wrap { max-width: 860px; margin: 40px auto; padding: 0 20px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:24px; margin-bottom:16px; }
+    h1 { margin:0 0 8px; font-size:32px; }
+    h2 { margin:0 0 10px; font-size:20px; }
+    p { margin:8px 0; line-height:1.6; }
+    .muted { color:var(--muted); }
+    a { color:#0a63ff; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    ul { margin:8px 0 0 20px; }
+    li { margin:6px 0; line-height:1.5; }
+    .footer { font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <h1>iCalZoom Support</h1>
+      <p class="muted">Support page for the iCalZoom macOS app.</p>
+      <p>
+        Need help? Please open a support ticket:
+        <a href="https://github.com/mehmetk89/icalzoom-support/issues" target="_blank" rel="noopener">
+          github.com/mehmetk89/icalzoom-support/issues
+        </a>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>What iCalZoom Does</h2>
+      <p>
+        iCalZoom adds a Zoom option to Apple Calendar's video call picker through a macOS conference provider extension.
+      </p>
+      <ul>
+        <li>Works with Apple Calendar on macOS.</li>
+        <li>Supports manual link mode (no Zoom Marketplace admin permission required).</li>
+        <li>Optional OAuth mode for dynamic Zoom meeting creation (if your Zoom app is approved).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Quick Troubleshooting</h2>
+      <ul>
+        <li>If “Zoom Meeting” does not appear, open iCalZoom once, then restart Calendar.</li>
+        <li>If you see timeout errors, use manual link mode with a fixed Zoom join URL.</li>
+        <li>If your company blocks Zoom app creation, manual link mode is the recommended setup.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Privacy</h2>
+      <p>
+        iCalZoom stores configuration locally on your Mac. The app does not run a developer backend service for your calendar data.
+      </p>
+      <p>
+        Zoom API calls are only made when OAuth mode is enabled by the user.
+      </p>
+    </section>
+
+    <p class="footer">Last updated: March 13, 2026</p>
+  </main>
+</body>
+</html>
